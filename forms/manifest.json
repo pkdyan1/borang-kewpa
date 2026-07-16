@@ -1,0 +1,442 @@
+{
+  "forms": [
+    {
+      "id": "kewpa-01",
+      "number": 1,
+      "code": "KEW.PA-1",
+      "title": "Borang Laporan Penerimaan Aset Alih Kerajaan",
+      "filename": "kewpa-01.pdf",
+      "path": "/forms/kewpa-01.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        1
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-02",
+      "number": 2,
+      "code": "KEW.PA-2",
+      "title": "Daftar Harta Modal",
+      "filename": "kewpa-02.pdf",
+      "path": "/forms/kewpa-02.pdf",
+      "pageCount": 2,
+      "sourcePages": [
+        2,
+        3
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-03",
+      "number": 3,
+      "code": "KEW.PA-3",
+      "title": "Daftar Inventori",
+      "filename": "kewpa-03.pdf",
+      "path": "/forms/kewpa-03.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        4
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-04",
+      "number": 4,
+      "code": "KEW.PA-4",
+      "title": "Senarai Daftar Harta Modal",
+      "filename": "kewpa-04.pdf",
+      "path": "/forms/kewpa-04.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        5
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-05",
+      "number": 5,
+      "code": "KEW.PA-5",
+      "title": "Senarai Daftar Inventori",
+      "filename": "kewpa-05.pdf",
+      "path": "/forms/kewpa-05.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        6
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-06",
+      "number": 6,
+      "code": "KEW.PA-6",
+      "title": "Daftar Pergerakan Harta Modal dan Inventori",
+      "filename": "kewpa-06.pdf",
+      "path": "/forms/kewpa-06.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        7
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-07",
+      "number": 7,
+      "code": "KEW.PA-7",
+      "title": "Senarai Aset Alih Kerajaan",
+      "filename": "kewpa-07.pdf",
+      "path": "/forms/kewpa-07.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        8
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-08",
+      "number": 8,
+      "code": "KEW.PA-8",
+      "title": "Laporan Tahunan Harta Modal dan Inventori",
+      "filename": "kewpa-08.pdf",
+      "path": "/forms/kewpa-08.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        9
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-09",
+      "number": 9,
+      "code": "KEW.PA-9",
+      "title": "Borang Aduan Kerosakan Aset Alih Kerajaan",
+      "filename": "kewpa-09.pdf",
+      "path": "/forms/kewpa-09.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        10
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-10",
+      "number": 10,
+      "code": "KEW.PA-10",
+      "title": "Laporan Pemeriksaan Harta Modal",
+      "filename": "kewpa-10.pdf",
+      "path": "/forms/kewpa-10.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        11
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-11",
+      "number": 11,
+      "code": "KEW.PA-11",
+      "title": "Laporan Pemeriksaan Inventori",
+      "filename": "kewpa-11.pdf",
+      "path": "/forms/kewpa-11.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        12
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-12",
+      "number": 12,
+      "code": "KEW.PA-12",
+      "title": "Sijil Tahunan Pemeriksaan Harta Modal dan Inventori",
+      "filename": "kewpa-12.pdf",
+      "path": "/forms/kewpa-12.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        13
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-13",
+      "number": 13,
+      "code": "KEW.PA-13",
+      "title": "Senarai Aset Alih Kerajaan Yang Memerlukan Penyelenggaraan",
+      "filename": "kewpa-13.pdf",
+      "path": "/forms/kewpa-13.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        14
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-14",
+      "number": 14,
+      "code": "KEW.PA-14",
+      "title": "Daftar Penyelenggaraan Harta Modal",
+      "filename": "kewpa-14.pdf",
+      "path": "/forms/kewpa-14.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        15
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-15",
+      "number": 15,
+      "code": "KEW.PA-15",
+      "title": "Lantikan Sebagai Lembaga Pemeriksa Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-15.pdf",
+      "path": "/forms/kewpa-15.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        16
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-16",
+      "number": 16,
+      "code": "KEW.PA-16",
+      "title": "Perakuan Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-16.pdf",
+      "path": "/forms/kewpa-16.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        17
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-17",
+      "number": 17,
+      "code": "KEW.PA-17",
+      "title": "Laporan Lembaga Pemeriksa Aset Alih Kerajaan",
+      "filename": "kewpa-17.pdf",
+      "path": "/forms/kewpa-17.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        18
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-18",
+      "number": 18,
+      "code": "KEW.PA-18",
+      "title": "Sijil Penyaksian Pemusnahan Aset Alih Kerajaan",
+      "filename": "kewpa-18.pdf",
+      "path": "/forms/kewpa-18.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        19
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-19",
+      "number": 19,
+      "code": "KEW.PA-19",
+      "title": "Sijil Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-19.pdf",
+      "path": "/forms/kewpa-19.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        20
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-20",
+      "number": 20,
+      "code": "KEW.PA-20",
+      "title": "Laporan Tahunan Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-20.pdf",
+      "path": "/forms/kewpa-20.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        21
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-21",
+      "number": 21,
+      "code": "KEW.PA-21",
+      "title": "Kenyataan Tawaran Tender Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-21.pdf",
+      "path": "/forms/kewpa-21.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        22
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-22",
+      "number": 22,
+      "code": "KEW.PA-22",
+      "title": "Borang Tender Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-22.pdf",
+      "path": "/forms/kewpa-22.pdf",
+      "pageCount": 2,
+      "sourcePages": [
+        23,
+        24
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-23",
+      "number": 23,
+      "code": "KEW.PA-23",
+      "title": "Jadual Tender Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-23.pdf",
+      "path": "/forms/kewpa-23.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        25
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-24",
+      "number": 24,
+      "code": "KEW.PA-24",
+      "title": "Kenyataan Tawaran Sebutharga Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-24.pdf",
+      "path": "/forms/kewpa-24.pdf",
+      "pageCount": 2,
+      "sourcePages": [
+        26,
+        27
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-25",
+      "number": 25,
+      "code": "KEW.PA-25",
+      "title": "Borang Sebutharga Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-25.pdf",
+      "path": "/forms/kewpa-25.pdf",
+      "pageCount": 2,
+      "sourcePages": [
+        28,
+        29
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-26",
+      "number": 26,
+      "code": "KEW.PA-26",
+      "title": "Jadual Sebutharga Pelupusan Aset Alih Kerajaan",
+      "filename": "kewpa-26.pdf",
+      "path": "/forms/kewpa-26.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        30
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-27",
+      "number": 27,
+      "code": "KEW.PA-27",
+      "title": "Kenyataan Jualan Lelongan Aset Alih Kerajaan",
+      "filename": "kewpa-27.pdf",
+      "path": "/forms/kewpa-27.pdf",
+      "pageCount": 3,
+      "sourcePages": [
+        31,
+        32,
+        33
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-28",
+      "number": 28,
+      "code": "KEW.PA-28",
+      "title": "Laporan Awal Kehilangan Aset Alih Kerajaan",
+      "filename": "kewpa-28.pdf",
+      "path": "/forms/kewpa-28.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        36
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-29",
+      "number": 29,
+      "code": "KEW.PA-29",
+      "title": "Pelantikan Jawatankuasa Penyiasat Kehilangan Aset Alih Kerajaan",
+      "filename": "kewpa-29.pdf",
+      "path": "/forms/kewpa-29.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        37
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-30",
+      "number": 30,
+      "code": "KEW.PA-30",
+      "title": "Laporan Akhir Kehilangan Aset Alih Kerajaan",
+      "filename": "kewpa-30.pdf",
+      "path": "/forms/kewpa-30.pdf",
+      "pageCount": 3,
+      "sourcePages": [
+        38,
+        39,
+        40
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-31",
+      "number": 31,
+      "code": "KEW.PA-31",
+      "title": "Sijil Hapus Kira Aset Alih Kerajaan",
+      "filename": "kewpa-31.pdf",
+      "path": "/forms/kewpa-31.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        41
+      ],
+      "extra": false
+    },
+    {
+      "id": "kewpa-32",
+      "number": 32,
+      "code": "KEW.PA-32",
+      "title": "Laporan Tindakan Surcaj/Tatatertib Aset Alih Kerajaan",
+      "filename": "kewpa-32.pdf",
+      "path": "/forms/kewpa-32.pdf",
+      "pageCount": 1,
+      "sourcePages": [
+        42
+      ],
+      "extra": false
+    },
+    {
+      "id": "lampiran-kembaran-b",
+      "number": null,
+      "code": "Lampiran",
+      "title": "Lampiran Kembaran B - Senarai Perkakasan Komputer",
+      "filename": "lampiran-kembaran-b.pdf",
+      "path": "/forms/lampiran-kembaran-b.pdf",
+      "pageCount": 2,
+      "sourcePages": [
+        34,
+        35
+      ],
+      "extra": true
+    }
+  ]
+}

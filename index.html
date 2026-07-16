@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KEWPA Online Filler</title>
+    <meta
+      name="description"
+      content="Isi borang KEW.PA 1 hingga KEW.PA 32 terus dalam browser."
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">PA</div>
+          <div>
+            <strong>KEWPA Online</strong>
+            <span>KEW.PA 1-32</span>
+          </div>
+        </div>
+
+        <label class="search">
+          <span aria-hidden="true">Cari</span>
+          <input id="searchInput" type="search" placeholder="Nama borang" />
+        </label>
+
+        <nav
+          id="formList"
+          class="form-list"
+          aria-label="Senarai borang KEWPA"
+        ></nav>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div class="current-form">
+            <span id="currentCode">KEW.PA</span>
+            <h1 id="currentTitle">Memuat borang...</h1>
+          </div>
+
+          <div class="toolbar" aria-label="Alat borang">
+            <div class="segment" role="group" aria-label="Mod alat">
+              <button id="selectTool" type="button" title="Pilih dan gerak">
+                Pilih
+              </button>
+              <button id="textTool" type="button" title="Tambah teks">
+                Teks
+              </button>
+              <button id="checkTool" type="button" title="Tambah tanda">
+                Tick
+              </button>
+            </div>
+
+            <div class="stepper" aria-label="Saiz tulisan">
+              <button id="smallerText" type="button" title="Kecilkan tulisan">
+                -
+              </button>
+              <span id="fontSizeLabel">10 pt</span>
+              <button id="biggerText" type="button" title="Besarkan tulisan">
+                +
+              </button>
+            </div>
+
+            <button id="deleteItem" class="icon-button" type="button" title="Padam item">
+              Padam
+            </button>
+            <button id="clearForm" class="icon-button" type="button" title="Kosongkan borang">
+              Reset
+            </button>
+            <a id="blankPdf" class="soft-button" download href="#">PDF kosong</a>
+            <button id="downloadPdf" class="primary-button" type="button">
+              PDF diisi
+            </button>
+          </div>
+        </header>
+
+        <div class="pagebar">
+          <div class="page-controls">
+            <button id="prevPage" type="button" title="Halaman sebelumnya">
+              <
+            </button>
+            <span id="pageLabel">Halaman 1 / 1</span>
+            <button id="nextPage" type="button" title="Halaman seterusnya">
+              >
+            </button>
+          </div>
+          <p>Draf tersimpan dalam browser peranti ini.</p>
+        </div>
+
+        <div class="document-zone">
+          <div id="pageStage" class="page-stage">
+            <div id="pdfStatus" class="pdf-status">Memuat PDF...</div>
+            <canvas id="pdfCanvas" aria-label="Paparan borang PDF"></canvas>
+            <div id="annotationLayer" class="annotation-layer"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./vendor/pdf-lib.min.js"></script>
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>
